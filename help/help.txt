@@ -1,0 +1,7 @@
+cd /Users/intatkhatov/Documents/AnkiBuilder #переход в папку
+source venv/bin/activate #активация venv
+python3 main.py test_words.json anki_cards.csv #запуск генерации CSV
+python3 csv_validator.py anki_cards.csv #проверка, что в CSV табуляции
+python3 db_utils.py stats #подсчёт слов в БД
+python3 db_utils.py clear #удаление слов из БД
+python3 pdf_extractor.py pdf/ChatGPT_1.pdf 2 2 #извлечение текста из PDF, pdf/ChatGPT_1.pdf путь к PDF-файлу, 2 начальная страница извлечения, 2 конечная страница
